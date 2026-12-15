@@ -1,0 +1,725 @@
+[
+  {
+    "title": "Al-Ahli vs Al Ittifaq",
+    "url": "https://roxiestreams.info/soccer-streams-1",
+    "start": 1797354000,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/fs2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/fs2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Zamora vs Real Betis",
+    "url": "https://roxiestreams.info/soccer-streams-2",
+    "start": 1797357600,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/prem1.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/prem1.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Colchester United vs Port Vale",
+    "url": "https://roxiestreams.info/soccer-streams-3",
+    "start": 1797363900,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/port.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/port.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Doncaster Rovers vs Oxford",
+    "url": "https://roxiestreams.info/soccer-streams-4",
+    "start": 1797363900,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/oxford.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/oxford.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Barcelona vs Real Zaragoza",
+    "url": "https://roxiestreams.info/soccer-streams-5",
+    "start": 1797364800,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/dep.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/prem.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/dep.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Bologna vs Palermo",
+    "url": "https://roxiestreams.info/soccer-streams-6",
+    "start": 1797364800,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/cbssn.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/cbssn.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Manchester City vs Bradford",
+    "url": "https://roxiestreams.info/soccer-streams-7",
+    "start": 1797364800,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/main.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/foot.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/main.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/dep.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Kennesaw State vs Tulsa",
+    "url": "https://roxiestreams.info/ncaa-streams-1",
+    "start": 1797373800,
+    "cat": "NFL",
+    "slug": "nfl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Florida Panthers vs Boston Bruins",
+    "url": "https://roxiestreams.info/nhl-streams-1",
+    "start": 1797379200,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/nhl.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nhl.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Calgary Flames vs Buffalo Sabres",
+    "url": "https://roxiestreams.info/nhl-streams-2",
+    "start": 1797379200,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/nhl2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nhl2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "New York Rangers vs New Jersey Devils",
+    "url": "https://roxiestreams.info/nhl-streams-3",
+    "start": 1797379200,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl3.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nhl3.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Tampa Bay Lightning vs Pittsburgh Penguins",
+    "url": "https://roxiestreams.info/nhl-streams-4",
+    "start": 1797379200,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl4.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nhl4.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Carolina Hurricanes vs Columbus Blue Jackets",
+    "url": "https://roxiestreams.info/nhl-streams-5",
+    "start": 1797379200,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl5.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nhl5.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Los Angeles Kings vs Detroit Red Wings",
+    "url": "https://roxiestreams.info/nhl-streams-6",
+    "start": 1797381000,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl6.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nhl6.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "San Antonio Spurs vs Cleveland Cavaliers",
+    "url": "https://roxiestreams.info/nba-streams-1",
+    "start": 1797382800,
+    "cat": "NBA",
+    "slug": "nba",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/nba.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nba.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Winnipeg Jets vs St. Louis Blues",
+    "url": "https://roxiestreams.info/nhl-streams-7",
+    "start": 1797382800,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl7.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nhl7.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Seattle Kraken vs Nashville Predators",
+    "url": "https://roxiestreams.info/nhl-streams-8",
+    "start": 1797382800,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Toronto Maple Leafs vs Minnesota Wild",
+    "url": "https://roxiestreams.info/nhl-streams-9",
+    "start": 1797382800,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "WWE NXT",
+    "url": "https://roxiestreams.info/wwe-streams",
+    "start": 1797382800,
+    "cat": "Fighting",
+    "slug": "fighting",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/wwe.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Buffalo vs North Texas",
+    "url": "https://roxiestreams.info/ncaa-streams-1",
+    "start": 1797386400,
+    "cat": "NFL",
+    "slug": "nfl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "New York Islanders vs Utah Mammoth",
+    "url": "https://roxiestreams.info/nhl-streams-10",
+    "start": 1797386400,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl10.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Washington Capitals vs Dallas Stars",
+    "url": "https://roxiestreams.info/nhl-streams-11",
+    "start": 1797388200,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl11.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Denver Nuggets vs Portland Trail Blazers",
+    "url": "https://roxiestreams.info/nba-streams-2",
+    "start": 1797393600,
+    "cat": "NBA",
+    "slug": "nba",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/nba2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nba2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ]
+  }
+]
