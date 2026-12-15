@@ -1,0 +1,47 @@
+name: Update RoxieStreams M3U Hourly
+
+on:
+  schedule:
+    # Runs at minute 0 of every 1 hour (UTC)
+    - cron: '0 * * * *'
+  workflow_dispatch: # Allows manual trigger in GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-roxie:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4
+
+      - name: Scrape RoxieStreams & generate M3U
+        env:
+          DISPLAY_TZ: 'Asia/Karachi'
+          OUTPUT_M3U: 'playlist.m3u'
+          OUTPUT_JSON: 'events.json'
+        run: python roxie_scraper.py
+
+      - name: Commit and push updated playlist
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add playlist.m3u events.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update roxiestreams playlist ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          else
+            echo "No changes to playlist.m3u"
+          fi
