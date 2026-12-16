@@ -11,7 +11,7 @@ https://tedesco.formaturamaxi.com.br/fs2.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://tedesco.formaturamaxi.com.br/bein.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-16 11:00 PM - Soccer: MarÃ­timo vs Lusitania FC Lourosa" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2026-12-16 11:00 PM - Soccer: MarÃ­timo vs Lusitania FC Lourosa
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-16 11:00 PM - Soccer: MarÃ­timo vs Lusitania FC Lourosa" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 2026-12-16 11:00 PM - Soccer: MarÃ­timo vs Lusitania FC Lourosa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
