@@ -183,7 +183,7 @@
     "cat": "Soccer",
     "slug": "soccer",
     "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
