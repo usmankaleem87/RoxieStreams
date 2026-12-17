@@ -155,19 +155,19 @@ https://admin2.formaturamaxi.com.br/nba10.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://tedesco.formaturamaxi.com.br/nba11.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-17 06:00 AM - Fighting: WWE Worlds Collide: Doomsday [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="true",[LIVE] 2026-12-17 06:00 AM - Fighting: WWE Worlds Collide: Doomsday [HLS 1]
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-17 06:00 AM - Fighting: AEW" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="true",[LIVE] 2026-12-17 06:00 AM - Fighting: AEW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/wwe.m3u8
+https://admin2.formaturamaxi.com.br/aew.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-17 06:00 AM - Fighting: WWE Worlds Collide: Doomsday [HLS 2]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="true",[LIVE] 2026-12-17 06:00 AM - Fighting: WWE Worlds Collide: Doomsday [HLS 2]
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-17 06:00 AM - Fighting: WWE Worlds Collide: Doomsday" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="true",[LIVE] 2026-12-17 06:00 AM - Fighting: WWE Worlds Collide: Doomsday
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/wwe.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-17 06:30 AM - NBA: Milwaukee Bucks vs Houston Rockets" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-17 06:30 AM - NBA: Milwaukee Bucks vs Houston Rockets
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-17 06:30 AM - NBA: Milwaukee Bucks vs Houston Rockets" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 2026-12-17 06:30 AM - NBA: Milwaukee Bucks vs Houston Rockets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
@@ -208,4 +208,10 @@ https://admin.formaturamaxi.com.br/nba.m3u8
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin2.formaturamaxi.com.br/nhl.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-20 06:00 AM - Fighting: AEW: Worlds End" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2026-12-20 06:00 AM - Fighting: AEW: Worlds End
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/aew.m3u8
 
