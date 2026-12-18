@@ -216,7 +216,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/tnt3.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/one.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
@@ -226,7 +226,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/tnt3.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/one.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
@@ -336,7 +336,7 @@
     "cat": "Soccer",
     "slug": "soccer",
     "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
