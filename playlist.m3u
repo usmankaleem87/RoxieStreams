@@ -179,6 +179,12 @@ https://admin2.formaturamaxi.com.br/nflalt.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin2.formaturamaxi.com.br/nba3.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-18 07:00 AM - NHL: Carolina Hurricanes vs Utah Mammoth" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="true",[LIVE] 2026-12-18 07:00 AM - NHL: Carolina Hurricanes vs Utah Mammoth
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl8.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-19 06:00 AM - Fighting: WWE Smackdown" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2026-12-19 06:00 AM - Fighting: WWE Smackdown
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
