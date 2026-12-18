@@ -212,7 +212,7 @@
     "cat": "Soccer",
     "slug": "soccer",
     "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
@@ -243,7 +243,7 @@
     "cat": "NFL",
     "slug": "nfl",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
@@ -274,7 +274,7 @@
     "cat": "Soccer",
     "slug": "soccer",
     "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
@@ -295,7 +295,7 @@
     "cat": "Soccer",
     "slug": "soccer",
     "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
