@@ -6,7 +6,7 @@
     "cat": "Fighting",
     "slug": "fighting",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
