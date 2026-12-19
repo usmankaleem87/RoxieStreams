@@ -957,7 +957,7 @@
     "cat": "Soccer",
     "slug": "soccer",
     "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
@@ -988,7 +988,7 @@
     "cat": "NHL",
     "slug": "nhl",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
