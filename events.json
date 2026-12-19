@@ -564,7 +564,7 @@
     "cat": "NBA",
     "slug": "nba",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
@@ -595,7 +595,7 @@
     "cat": "NBA",
     "slug": "nba",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
@@ -626,7 +626,7 @@
     "cat": "NBA",
     "slug": "nba",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
@@ -657,7 +657,7 @@
     "cat": "NHL",
     "slug": "nhl",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
-    "state": "upcoming",
+    "state": "live",
     "sources": [
       {
         "type": "hls",
